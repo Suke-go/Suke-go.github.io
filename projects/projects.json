@@ -57,6 +57,14 @@
           ],
           "image": "image/projects/bakebake-generator.jpg",
           "image_alt": "Landing screen of the BAKEBAKE XR generator",
+          "media": {
+            "src": "image/projects/bakebake-portfolio.webp",
+            "expand": true,
+            "alt": "A grid of generated yokai in styles ranging from ink wash to woodblock prints",
+            "alt_ja": "水墨画風の妖怪や浮世絵風の街並みに現れる妖怪を並べた一覧",
+            "caption": "Yokai made with the generator. Some take the form of a single creature, while others blend into a street or a room. Select the image to enlarge it.",
+            "caption_ja": "ばけばけ発生器から生まれた妖怪たち。一体の生き物として描かれたものも、街並みや部屋の風景に溶け込んだものもあります。画像を選ぶと拡大できます。"
+          },
           "description": "An installation that compresses the naming of a yokai into a few minutes. A visitor describes an unexplained experience; the system retrieves similar records from the Nichibunken database and proposes candidate names, short narratives, and an image in one of five pictorial styles, which the visitor accepts, edits, or replaces. The entry is printed on thermal paper that fades. At YOKAI EXPO 2026 on Shodoshima, some entries named workplace and infrastructure unease with no precedent in the database.",
           "links": [
             {
@@ -131,6 +139,15 @@
       ],
       "related": [
         {
+          "date": "2027",
+          "kind": "XR Gallery",
+          "title": "Bakebake XR: Returning Archived Yokai Legends to the Body",
+          "video": "_V_qBqVXFO0",
+          "authors": ["Mirai Hoshikawa", "Riri Ikebe", "Hiroki Ichikura", "Kosuke Shimizu"],
+          "venue": "IEEE VR 2027 XR Gallery (VRW Proceedings)",
+          "status": "Accepted"
+        },
+        {
           "date": "2026-01",
           "kind": "Journal (Special Issue)",
           "title": "\"Bakebake XR\": A Platform for Interactive Digital Storytelling to Preserve Youkai Using Immersive Technology and AI",
@@ -156,6 +173,7 @@
     {
       "slug": "metapuppet",
       "title": "MetaPuppet",
+      "x_post": "https://x.com/afcfd_/status/2095467591439388735",
       "subtitle": "Operating your own body like a marionette",
       "image": "image/metapuppet-ring-targets-sync.png",
       "image_alt": "MetaPuppet participant reaching for glowing ring targets in VR",
@@ -906,8 +924,16 @@
           "date": "2026",
           "subtitle": "Separating self-representation from self-situating guidance",
           "subtitle_ja": "自己表象と「その場にいる」想像の促しを切り分ける後続研究",
-          "description": "An ongoing study that treats personalization as two separate design choices. Self-representation morphs a recurring character's face toward the viewer's own. Self-situating guidance is a single sentence shown before a film that asks viewers to imagine being in the place depicted. Adult visitors to an exhibition in Nagasaki watch four short films about the atomic bombing under conditions that cross the two factors, and a second, exploratory study records conversations between pairs who watch together. Results have not yet been reported.",
-          "description_ja": "顔の個人化を二つの設計要素に分けて検討する、進行中の研究です。一つは登場人物の顔を鑑賞者の顔に近づける自己表象、もう一つは映像の前に「自分がその場にいると想像して見る」よう促す一文です。長崎での展示に訪れた成人が、両者を組み合わせた条件で原爆に関わる4本の短い映像を鑑賞します。二人で鑑賞した後の会話を記録する探索的な調査も含みます。結果は未発表です。",
+          "description": "At an exhibition in Nagasaki, 22 participants each watched four scenes of everyday life before and after the atomic bombing. We varied whose face appeared on a character (their own or an unfamiliar face) and what they were asked to do (observe the scene or imagine being there). Each participant saw all four combinations and described their perspective and what caught their attention after each scene. Results are unpublished.",
+          "description_ja": "長崎の展示で、22人が原爆投下前後の日常を描いた4つの場面を鑑賞しました。登場人物に重ねる顔を「自分の顔」と「知らない人の顔」の2通り、鑑賞前の指示を「場面を観察する」と「自分がその場にいると想像する」の2通りに変えました。全員が4つの組み合わせを一度ずつ体験し、場面ごとに、どこから見ているように感じたか、何に注意が向いたかを答えました。結果は未発表です。",
+          "media": {
+            "src": "image/projects/nagasaki-flow.webp",
+            "expand": true,
+            "alt": "Preview, face alignment, casting check and viewing on the exhibition display",
+            "alt_ja": "展示用の画面の前で見本を見て、顔の位置を合わせ、配役を確認し、合成映像を鑑賞するまでの4段階",
+            "caption": "AVATARIUM Portable at the exhibition. Visitors preview a scene, line up with a character, check the casting and watch the composite.",
+            "caption_ja": "展示で使ったAVATARIUM Portableの操作の流れ。見本の映像を見て、登場人物の位置に顔を合わせます。撮影した顔がどの人物に重なるかを確かめてから、合成した映像を鑑賞します。"
+          },
           "links": []
         }
       ]

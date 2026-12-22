@@ -49,7 +49,7 @@ UI = {
         'ongoing': '継続中', 'switch': 'EN',
         'category': {'research': '研究', 'art': '作品', 'community': 'コミュニティ', 'engineering': '技術支援'},
         'deck': {'prev': '前のスライド', 'next': '次のスライド', 'slide': 'スライド', 'full': '全画面表示'},
-        'status': {'Forthcoming': '掲載予定', 'In press': '印刷中'},
+        'status': {'Accepted': '採択', 'Forthcoming': '掲載予定', 'In press': '印刷中'},
     },
 }
 
@@ -225,9 +225,9 @@ def pub_item(o, lang, prefix):
     return (
         '<li class="pub">'
         f'<span class="pub-date">{fmt_date(o["date"])}<span>{e(o["kind"])}</span></span>'
-        f'<span><strong class="pub-title">{e(o["title"])}</strong>'
+        f'<div><strong class="pub-title">{e(o["title"])}</strong>'
         f'<span class="pub-line">{authors(o["authors"])}</span>'
-        f'<span class="pub-line">{venue}</span></span>'
+        f'<span class="pub-line">{venue}</span>{media(o, lang, prefix)}</div>'
         '</li>'
     )
 
@@ -279,8 +279,12 @@ def media(node, lang, prefix):
     out = []
     if node.get('media'):
         m = node['media']
+        src = e(resolve(m["src"], prefix))
+        img = f'<img src="{src}" alt="{e(tx(m, "alt", lang))}" loading="lazy">'
+        if m.get('expand'):
+            img = f'<a href="{src}">{img}</a>'
         out.append(
-            f'<figure class="figure"><img src="{resolve(m["src"], prefix)}" alt="{e(m["alt"])}" loading="lazy">'
+            f'<figure class="figure">{img}'
             f'<figcaption>{e(tx(m, "caption", lang))}</figcaption></figure>'
         )
     if node.get('video'):
@@ -290,6 +294,15 @@ def media(node, lang, prefix):
             'referrerpolicy="strict-origin-when-cross-origin" '
             'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
             'allowfullscreen></iframe>'
+        )
+    if node.get('x_post'):
+        post = e(node['x_post'])
+        label = 'Xで動画を見る' if lang == 'ja' else 'Watch the video on X'
+        out.append(
+            f'<blockquote class="twitter-tweet" data-dnt="true" data-conversation="none">'
+            f'<a href="{post.replace("https://x.com/", "https://twitter.com/")}">@{post.split("/")[3]}</a></blockquote>'
+            f'<a href="{post}/video/1" target="_blank" rel="noopener">{label} ↗</a>'
+            '<script async src="https://platform.twitter.com/widgets.js"></script>'
         )
     out += [deck(s, lang, prefix) for s in node.get('slides', [])]
     return ''.join(out)
